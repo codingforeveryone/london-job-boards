@@ -29,6 +29,7 @@ ___
 ---
 
 ##Other
+* [CareerBoom](https://careerboom.ai) AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 * [Glassdoor](http://www.glassdoor.co.uk) Useful for finding employee reviews and potential interview questions!
 * [Remote jobs](https://github.com/josiahsprague/remote-job-boards) Lists of remote job boards. It's missing remoteok.io
 * [Slack job board ](http://slackatwork.com/) Jobs where the teams use slack
