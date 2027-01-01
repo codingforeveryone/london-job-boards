@@ -31,6 +31,7 @@ ___
 ##Other
 * [Glassdoor](http://www.glassdoor.co.uk) Useful for finding employee reviews and potential interview questions!
 * [Remote jobs](https://github.com/josiahsprague/remote-job-boards) Lists of remote job boards. It's missing remoteok.io
+* [FreshRemoteRoles](https://freshremoteroles.com/remote-jobs-in-united-kingdom) Fully remote jobs open to applicants in the UK, checked before listing
 * [Slack job board ](http://slackatwork.com/) Jobs where the teams use slack
 * [Somewhere](http://somewherehq.com/) Visual CVs, founder based in London
 * [Rise High](http://risehigh.co/) "Top non tech jobs in London startups. Marketing, sales, business development and operations roles."
